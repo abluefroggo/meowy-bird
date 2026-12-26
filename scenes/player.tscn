@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://car4i56f1ny3x"]
 
-[ext_resource type="Texture2D" uid="uid://dyav3vd606teb" path="res://icon.svg" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://b5oihjaf75w1c" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bxx7hsujw8s1g" path="res://assets/player.png" id="2_g2els"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j40oy"]
 size = Vector2(99, 99)
@@ -19,7 +19,9 @@ limit_top = 0
 limit_bottom = 640
 
 [node name="Sprite2D" type="Sprite2D" parent="player" unique_id=2121543388]
-texture = ExtResource("1_3vyb7")
+position = Vector2(0, 10)
+scale = Vector2(2.984375, 2.984375)
+texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=743219163]
 position = Vector2(-1.5, -0.5)

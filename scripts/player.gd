@@ -1,5 +1,6 @@
 extends CharacterBody2D
 
+
 signal died
 
 const SPEED = 250.0
@@ -12,12 +13,16 @@ var started = false
 
 var alive = true
 
+
+@onready var audio = $audio
+
 func _physics_process(delta: float) -> void:
 	if not alive:
 		return
 	if Input.is_action_just_pressed("jump"):
 		velocity.y = FLAP_STRENGTH
 		started = true
+		audio.play()
 		
 	if not started:
 		return

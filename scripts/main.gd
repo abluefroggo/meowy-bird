@@ -23,7 +23,9 @@ var can_restart = false
 @onready var score_label = $UI/ScoreLabel
 @onready var message_label = $UI/MessageLabel
 
+
 func _ready() -> void:
+	score_label.text = "score: " + str(score) + " highscore: " + str(GameData.highscore)
 	player.died.connect(_on_player_died)
 
 func _process(delta: float) -> void:
@@ -51,13 +53,15 @@ func spawn_icicles(x: float) -> void:
 
 func _on_scored() -> void:
 	score += 1
-	score_label.text = str(score)
+	score_label.text = "score: " + str(score) + " highscore: " + str(GameData.highscore)
 	
 	
 func _on_player_died() -> void:
 	game_over = true
+	if score >= GameData.highscore:
+		GameData.highscore = score
 	
-	message_label.text = "oh no, the reindeer are not impressed :c\npress space to try again"
+	message_label.text = "oh no, mraow maow meow :c\npress space to try again"
 	message_label.show()
 	
 	await get_tree().create_timer(0.5).timeout

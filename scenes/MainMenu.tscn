@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bvn7miy5xfv2n"]
+
+[ext_resource type="Script" uid="uid://b7crkue8xcs0n" path="res://scenes/main_menu.gd" id="1_2wh52"]
+[ext_resource type="FontFile" uid="uid://bp4smb2wqacbe" path="res://assets/Redaction_50/Redaction50-Bold.ttf" id="1_yqorp"]
+[ext_resource type="FontFile" uid="uid://cbal72iicwyr0" path="res://assets/Redaction_50/Redaction50-Regular.ttf" id="3_ow34m"]
+[ext_resource type="Texture2D" uid="uid://bg4oekqssygr1" path="res://assets/froggopfp copy.png" id="4_ow34m"]
+
+[node name="MainMenu" type="Control" unique_id=130482822]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2wh52")
+
+[node name="title" type="Label" parent="." unique_id=226187206]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 37.0
+offset_right = 484.0
+offset_bottom = 125.0
+theme_override_fonts/font = ExtResource("1_yqorp")
+theme_override_font_sizes/font_size = 64
+text = "Meowy Bird :3"
+
+[node name="startbutton" type="Button" parent="." unique_id=665541945]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 148.0
+offset_right = 375.0
+offset_bottom = 211.0
+theme_override_fonts/font = ExtResource("3_ow34m")
+theme_override_font_sizes/font_size = 32
+text = "Start"
+
+[node name="creditsbutton" type="Button" parent="." unique_id=1660614508]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 230.0
+offset_right = 374.0
+offset_bottom = 293.0
+theme_override_fonts/font = ExtResource("3_ow34m")
+theme_override_font_sizes/font_size = 32
+text = "Credits"
+
+[node name="FroggopfpCopy" type="Sprite2D" parent="." unique_id=1811084660]
+position = Vector2(845, 339)
+texture = ExtResource("4_ow34m")
+
+[node name="credits" type="Label" parent="." unique_id=1978731513]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 328.0
+offset_right = 551.0
+offset_bottom = 469.0
+theme_override_font_sizes/font_size = 20
+text = "Meow Sound Effect by Yomecerlm3 from Pixabay
+
+Redaction 50 font designed by MCKL - OFL licence"
+
+[connection signal="pressed" from="startbutton" to="." method="_on_startbutton_pressed"]
+[connection signal="pressed" from="creditsbutton" to="." method="_on_creditsbutton_pressed"]

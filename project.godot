@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="d2AdventFlappyBird"
-run/main_scene="uid://bbktq4d7t2228"
+run/main_scene="uid://bvn7miy5xfv2n"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*uid://c5u6kexh1loeg"
 
 [display]
 

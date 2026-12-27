@@ -3,7 +3,7 @@ A very simple flappy bird type game. Made in Godot 4.7 with GDScript.
 
 ## Controls
 Space or Left click to make the cat jump :D
->^. .^<
+```>^. .^< ```
 
 ## Features
  - a kinda annoying meow sound effect plays when you jump

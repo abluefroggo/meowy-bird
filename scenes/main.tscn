@@ -2,21 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://car4i56f1ny3x" path="res://scenes/player.tscn" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://gwsfh0fvcleu" path="res://scripts/main.gd" id="1_sugp2"]
-[ext_resource type="Texture2D" uid="uid://fneq8vbh7wum" path="res://assets/tilemap.png" id="2_0wfyh"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sugp2"]
-texture = ExtResource("2_0wfyh")
-texture_region_size = Vector2i(64, 64)
-0:0/0 = 0
-1:0/0 = 0
-2:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-2:1/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_j40oy"]
-tile_size = Vector2i(64, 64)
-sources/0 = SubResource("TileSetAtlasSource_sugp2")
+[ext_resource type="TileSet" uid="uid://d1fk4o1gqejvs" path="res://scenes/tile_set.tres" id="2_sugp2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j40oy"]
 size = Vector2(3000, 64)
@@ -30,7 +16,7 @@ repeat_times = 3
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Parallax2D" unique_id=333353368]
 tile_map_data = PackedByteArray("AAAAAAkAAAACAAEAAAABAAkAAAACAAEAAAACAAkAAAACAAEAAAADAAkAAAACAAEAAAAEAAkAAAACAAEAAAAFAAkAAAACAAEAAAAGAAkAAAACAAEAAAAHAAkAAAACAAEAAAAIAAkAAAACAAEAAAAAAAAAAAACAAAAAAABAAAAAAACAAAAAAACAAAAAAACAAAAAAADAAAAAAACAAAAAAAEAAAAAAACAAAAAAAFAAAAAAACAAAAAAAGAAAAAAACAAAAAAAHAAAAAAACAAAAAAAIAAAAAAACAAAAAAAJAAAAAAACAAAAAAALAAAAAAACAAAAAAAKAAAAAAACAAAAAAAMAAAAAAACAAAAAAANAAAAAAACAAAAAAAOAAAAAAACAAAAAAAPAAAAAAACAAAAAAAQAAAAAAACAAAAAAARAAAAAAACAAAAAAARAAkAAAACAAEAAAAQAAkAAAACAAEAAAAPAAkAAAACAAEAAAANAAkAAAACAAEAAAAOAAkAAAACAAEAAAAMAAkAAAACAAEAAAALAAkAAAACAAEAAAAKAAkAAAACAAEAAAAJAAkAAAACAAEAAAA=")
-tile_set = SubResource("TileSet_j40oy")
+tile_set = ExtResource("2_sugp2")
 
 [node name="Player" parent="." unique_id=1986716545 instance=ExtResource("1_o5qli")]
 position = Vector2(0, 320)

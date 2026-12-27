@@ -6,3 +6,8 @@ extends Node2D
 
 func _process(delta: float) -> void:
 	borders.global_position.x = player.global_position.x
+
+
+const icicles_scene = preload("res://scenes/icicles.tscn")
+
+const SPACING = 450.0
